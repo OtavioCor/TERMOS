@@ -1,6 +1,6 @@
 const fs = require('node:fs');
 const path = require('node:path');
-const { salvarMaquinas } = require('./aula04');
+// const { salvarMaquinas } = require('./aula04');
 
 const lista = path.join(__dirname, 'maquinas.json');
 
@@ -13,6 +13,10 @@ function carregarDados() {
         return[];
     }
     return JSON.parse(texto);
+
+    function salvarMaquinas(maquinas) {
+        fs.writeFileSync(lista, JSON.stringify(maquinas, null, 2), 'utf-8');
+    }
 }
 
 const {carregarDados} = require("./aula01");
