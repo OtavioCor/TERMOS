@@ -25,7 +25,7 @@ function removerMaquina(id) {
         return false;
     }
     // Remove 1 item a partir do índice encontrado
-    const [maquinaRemovida] = maquinas.splice(indice, 1);
+    const [maquinaRemovida] = maquinas.splice(indice, 1); // Esse 1 determina quantos quero apagar. Caso coloque 2, apagará esse e mais o próximo
 
     salvarMaquinas(maquinas);
     console.log(`[SUCESSO] Maquina '${maquinaRemovida.nome}' (ID:${maquinaRemovida}) foi removida.`)
@@ -36,3 +36,4 @@ function removerMaquina(id) {
 console.log("Teste - Remover Maquina");
 removerMaquina(5); // Remove a maquina 5
 removerMaquina(999); // Tenta remover um ID inexistente
+''

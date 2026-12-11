@@ -1,8 +1,9 @@
-const busca = require('./aula01')
+const busca = require('./aula01') // Permite importar o function de outro file
 
 function buscarPorId(maquinas, id) {
-    const encontrada = maquinas.find((m) => m.id === id);
-    return encontrada ?? null;
+    const encontrada = maquinas.find((m) => m.id === id); // maquinas.find = procurar nas maquinas uma informação
+    // => = Implica
+    return encontrada ?? null; // ?? = OU, ou devolve o id ou não devolve nada
 }
 
 const lista = busca.carregarDados();
